@@ -1,0 +1,47 @@
+:root {
+  --capa: #1f4a3a;
+  --chao: #eef2ee;
+  --folha: #ffffff;
+  --pauta: #c9dccf;
+  --tinta: #1c2321;
+  --tinta-suave: #50605a;
+  --caneta: #1f3fa8;
+}
+
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+::selection { background: #e4e9f7; }
+
+body {
+  margin: 0;
+  background: var(--chao);
+  color: var(--tinta);
+  font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+.capa { background: var(--capa); color: #fff; }
+.capa .faixa { max-width: 760px; margin: 0 auto; padding: 20px 24px; display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
+.capa .marca { font-weight: 700; font-size: 19px; color: #fff; text-decoration: none; }
+.capa nav { display: flex; gap: 20px; }
+.capa nav a { color: #dfe9e3; text-underline-offset: 4px; }
+.capa nav a[aria-current] { color: #fff; font-weight: 600; }
+
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 56px; }
+.folha { background: var(--folha); border-top: 3px solid var(--capa); padding: 32px 36px 40px; }
+
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; color: var(--capa); }
+h2 { font-size: 20px; line-height: 1.3; margin: 36px 0 8px; color: var(--capa); }
+p, ul { margin: 0 0 14px; max-width: 68ch; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--caneta); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--caneta); outline-offset: 2px; }
+.lead { font-size: 19px; color: var(--tinta-suave); }
+.data { font-size: 15px; color: var(--tinta-suave); }
+
+footer { max-width: 760px; margin: 0 auto; padding: 0 24px 40px; font-size: 15px; color: var(--tinta-suave); }
+
+@media (max-width: 600px) {
+  .folha { padding: 24px 20px 28px; }
+  h1 { font-size: 28px; }
+}
